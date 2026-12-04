@@ -35,4 +35,4 @@ The 1000×1000 image has 100 times as many pixels as the 100×100 image and took
 
 ## Demo Video
 
-**Pending.**
+[Watch the grayscale converter demo on YouTube](https://youtu.be/MBPtUepqxKg)
